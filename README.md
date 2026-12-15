@@ -1,4 +1,4 @@
-# 本项目源自https://github.com/GoDannyLai/binlog_rollback 进行二次开发而来
+本项目源自https://github.com/GoDannyLai/binlog_rollback 进行二次开发而来
 # my2sql
 go版MySQL binlog解析工具，通过解析MySQL binlog ，可以生成原始SQL、回滚SQL、去除主键的INSERT SQL等，也可以生成DML统计信息。类似工具有binlog2sql、MyFlash、my2fback等，本工具基于my2fback、binlog_rollback工具二次开发而来。
 
